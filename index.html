@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ahmed Darwish - Senior Android Engineer in Cairo, Egypt. Kotlin, Kotlin Multiplatform, Jetpack Compose, Spring Boot. 10 years building production Android apps.">
+<meta name="author" content="Ahmed Darwish">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ahmed Darwish - Senior Android Engineer">
+<meta property="og:description" content="Kotlin & Kotlin Multiplatform engineer in Cairo. 10 years of production Android delivery.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B1%3C/text%3E%3C/svg%3E">
+<title>Ahmed Darwish CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+
+<style>
+:root{
+  --ground:#F6F8F7;
+  --surface:#FFFFFF;
+  --surface-2:#EDF2F1;
+  --ink:#111F1D;
+  --ink-2:#2C3E3B;
+  --muted:#5E7370;
+  --rule:#DBE4E2;
+  --accent:#0B6E6E;
+  --accent-ink:#075353;
+  --accent-soft:#E0EFED;
+  --signal:#B4610E;
+  --shadow:0 1px 2px rgba(17,31,29,.05), 0 8px 24px -16px rgba(17,31,29,.22);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#0C1413;
+    --surface:#121C1B;
+    --surface-2:#182322;
+    --ink:#E9F0EE;
+    --ink-2:#C6D4D1;
+    --muted:#8FA5A2;
+    --rule:#243230;
+    --accent:#57CFBE;
+    --accent-ink:#8BE3D5;
+    --accent-soft:#15302C;
+    --signal:#E6A45C;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#0C1413;
+  --surface:#121C1B;
+  --surface-2:#182322;
+  --ink:#E9F0EE;
+  --ink-2:#C6D4D1;
+  --muted:#8FA5A2;
+  --rule:#243230;
+  --accent:#57CFBE;
+  --accent-ink:#8BE3D5;
+  --accent-soft:#15302C;
+  --signal:#E6A45C;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.8);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--ground);
+  color:var(--ink);
+  font-family:"IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size:16px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.page{max-width:1080px;margin:0 auto;padding:clamp(24px,4vw,56px) clamp(18px,4vw,40px) 72px}
+
+/* ---------- masthead ---------- */
+.masthead{
+  display:grid;
+  gap:22px;
+  padding-bottom:28px;
+  border-bottom:2px solid var(--ink);
+}
+.eyebrow{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.72rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin:0;
+}
+.name{
+  font-family:"Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  font-weight:800;
+  font-size:clamp(2.6rem,7vw,4.4rem);
+  line-height:.95;
+  letter-spacing:-.03em;
+  margin:0;
+  text-wrap:balance;
+}
+.role{
+  font-family:"Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  font-weight:500;
+  font-size:clamp(1.05rem,2.4vw,1.4rem);
+  color:var(--ink-2);
+  margin:.45rem 0 0;
+}
+.pitch{
+  margin:.9rem 0 0;
+  max-width:62ch;
+  color:var(--muted);
+}
+.contact{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.contact a, .contact span{
+  display:inline-block;
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.78rem;
+  padding:6px 11px;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:var(--surface);
+  color:var(--ink-2);
+  text-decoration:none;
+}
+.contact a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.contact a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- shell ---------- */
+.shell{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 268px;
+  gap:clamp(28px,4vw,56px);
+  margin-top:38px;
+  align-items:start;
+}
+@media (max-width:880px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+}
+.col{display:grid;gap:38px;min-width:0}
+
+section{display:grid;gap:16px}
+.sec-head{
+  display:flex;
+  align-items:baseline;
+  gap:12px;
+  border-bottom:1px solid var(--rule);
+  padding-bottom:7px;
+}
+.sec-head h2{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  margin:0;
+  color:var(--accent);
+}
+.sec-head .count{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.7rem;
+  color:var(--muted);
+  margin-left:auto;
+  font-variant-numeric:tabular-nums;
+}
+
+.lede{margin:0;max-width:68ch;color:var(--ink-2)}
+.lede + .lede{margin-top:-4px}
+
+/* ---------- experience rail ---------- */
+.rail{display:grid;gap:0;list-style:none;margin:0;padding:0}
+.job{
+  position:relative;
+  padding:0 0 30px 26px;
+  border-left:1px solid var(--rule);
+}
+.job:last-child{padding-bottom:0;border-left-color:transparent}
+.job::before{
+  content:"";
+  position:absolute;
+  left:-5px;
+  top:7px;
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--ground);
+  border:2px solid var(--rule);
+}
+.job.now::before{background:var(--signal);border-color:var(--signal)}
+.job-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.job h3{
+  font-family:"Bricolage Grotesque", ui-sans-serif, sans-serif;
+  font-weight:700;
+  font-size:1.12rem;
+  letter-spacing:-.01em;
+  margin:0;
+}
+.org{font-weight:600;color:var(--accent-ink)}
+.when{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.72rem;
+  color:var(--muted);
+  margin-left:auto;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.job ul{margin:10px 0 0;padding-left:1.05rem;display:grid;gap:5px}
+.job li{color:var(--ink-2);max-width:66ch}
+.job li::marker{color:var(--accent)}
+
+/* ---------- projects ---------- */
+.projects{display:grid;gap:12px}
+.proj{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-radius:3px;
+  padding:15px 17px;
+  box-shadow:var(--shadow);
+  display:grid;
+  gap:7px;
+}
+.proj-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px}
+.proj h3{
+  font-family:"Bricolage Grotesque", ui-sans-serif, sans-serif;
+  font-size:1rem;
+  font-weight:700;
+  margin:0;
+}
+.proj .when{margin-left:auto}
+.proj p{margin:0;color:var(--ink-2);font-size:.94rem;max-width:70ch}
+.stack{display:flex;flex-wrap:wrap;gap:5px;list-style:none;margin:0;padding:0}
+.stack li{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.68rem;
+  padding:2px 7px;
+  border-radius:2px;
+  background:var(--accent-soft);
+  color:var(--accent-ink);
+}
+
+/* ---------- aside ---------- */
+.aside{display:grid;gap:30px;align-content:start}
+@media (max-width:880px){.aside{margin-top:8px}}
+.block{display:grid;gap:12px}
+.block h2{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin:0;
+  padding-bottom:6px;
+  border-bottom:1px solid var(--rule);
+}
+.skillset{display:grid;gap:13px;margin:0;padding:0}
+.skillset dt{
+  font-size:.74rem;
+  font-weight:600;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:5px;
+}
+.skillset dd{margin:0;display:flex;flex-wrap:wrap;gap:5px}
+.skillset dd span{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.71rem;
+  padding:3px 8px;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:var(--surface);
+  color:var(--ink-2);
+}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.facts li{display:grid;gap:1px}
+.facts .k{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.67rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.facts .v{font-size:.92rem;color:var(--ink-2)}
+.facts .v.num{font-family:"JetBrains Mono", ui-monospace, monospace;font-variant-numeric:tabular-nums}
+.facts a{color:var(--accent-ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+.facts a:hover{border-bottom-color:var(--accent)}
+.facts a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- education ---------- */
+.edu{display:grid;gap:14px;list-style:none;margin:0;padding:0}
+.edu li{
+  display:grid;
+  gap:3px;
+  padding-left:15px;
+  border-left:2px solid var(--accent-soft);
+}
+.edu h3{font-family:"Bricolage Grotesque",ui-sans-serif,sans-serif;font-size:1rem;font-weight:700;margin:0}
+.edu .sub{color:var(--ink-2);font-size:.94rem}
+.edu .when{margin-left:0;display:block}
+
+footer.foot{
+  margin-top:52px;
+  padding-top:16px;
+  border-top:1px solid var(--rule);
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.69rem;
+  color:var(--muted);
+  line-height:1.7;
+}
+
+@media print{
+  body{background:#fff;color:#000;font-size:10.5pt}
+  .page{padding:0;max-width:none}
+  .proj{box-shadow:none;break-inside:avoid}
+  .job{break-inside:avoid}
+  .shell{grid-template-columns:1fr 240px;gap:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+}
+</style>
+<style>
+.dl{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:.78rem;padding:7px 13px;border-radius:2px;
+  background:var(--accent);color:var(--ground);
+  text-decoration:none;border:1px solid var(--accent);
+}
+.dl:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+.dl:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contact li.dl-item{margin-left:auto}
+@media (max-width:620px){.contact li.dl-item{margin-left:0}}
+@media print{.dl-item{display:none}}
+</style>
+</head>
+<body>
+
+
+<div class="page">
+
+  <header class="masthead">
+    <div>
+      <p class="eyebrow">Cairo, Egypt &middot; open to senior mobile roles</p>
+      <h1 class="name">Ahmed Darwish</h1>
+      <p class="role">Senior Android Engineer &middot; Kotlin &amp; Kotlin Multiplatform</p>
+      <p class="pitch">Ten years shipping production Android apps, the last seven leading mobile delivery at Awfar. Increasingly full-stack: Kotlin on the phone and on the server, with the CI/CD and release tooling in between.</p>
+    </div>
+    <ul class="contact">
+      <li><a href="mailto:ahmed.darwish.dev@gmail.com">ahmed.darwish.dev@gmail.com</a></li>
+      <li><a href="tel:+201112321940">+20 111 232 1940</a></li>
+      <li><a href="https://www.linkedin.com/in/eng-ahmed-darwish/">linkedin.com/in/eng-ahmed-darwish</a></li>
+      <li><a href="https://github.com/darwish1994">github.com/darwish1994</a></li>
+      <li><span>Maadi, Cairo</span></li>
+      <li class="dl-item"><a class="dl" href="Ahmed_Darwish_CV.pdf" download>Download PDF &darr;</a></li>
+    </ul>
+  </header>
+
+  <div class="shell">
+
+    <div class="col">
+
+      <section>
+        <div class="sec-head"><h2>Profile</h2></div>
+        <p class="lede">Android engineer since 2016, working end to end on high-traffic consumer apps in Kotlin and Java: architecture, complex UI, offline data, release engineering, and the backend contracts the app depends on. Comfortable owning a feature from API design through Play Console rollout.</p>
+        <p class="lede">Recent work has moved toward Kotlin Multiplatform and Compose Multiplatform for shared Android/iOS codebases, and toward Kotlin + Spring Boot services (MongoDB, RabbitMQ, hexagonal architecture) so mobile teams are not blocked on someone else's endpoint. Regular mentor and code reviewer; comfortable setting standards for a team rather than only following them.</p>
+      </section>
+
+      <section>
+        <div class="sec-head"><h2>Experience</h2><span class="count">2016 &ndash; present</span></div>
+        <ol class="rail">
+
+          <li class="job now">
+            <div class="job-head">
+              <h3>Senior Android Developer</h3>
+              <span class="org">Awfar Market</span>
+              <span class="when">Feb 2019 &ndash; present</span>
+            </div>
+            <ul>
+              <li>Design, build, and maintain production Android applications in Kotlin and Java, including a pharmacy e-commerce app for El Ezaby and a school-management product.</li>
+              <li>Optimised app performance for a ~20% improvement in load times across the supported device range.</li>
+              <li>Built CI/CD pipelines (Jenkins, GitHub Actions, Firebase App Distribution) covering build flavours, signing, distribution, and Play Console release.</li>
+              <li>Integrated AI/ML models into product features to lift user engagement.</li>
+              <li>Lead code reviews and mentor junior developers; own architecture and coding standards for the mobile codebase.</li>
+              <li>Work directly with product managers, designers, and backend engineers to scope and ship new features.</li>
+              <li>Hardened app security around user data handling and authentication.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3>Senior Android Developer</h3>
+              <span class="org">Digital Yard</span>
+              <span class="when">Feb 2021 &ndash; Nov 2021</span>
+            </div>
+            <ul>
+              <li>Built native Android apps and internal frameworks in Kotlin and Java.</li>
+              <li>Defined app architecture and implemented complex, state-heavy user interfaces.</li>
+              <li>Developed Cisco communication plugins in Java for integration with client systems.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3>Android Developer</h3>
+              <span class="org">Logapps</span>
+              <span class="when">Jan 2018 &ndash; Mar 2019</span>
+            </div>
+            <ul>
+              <li>Shipped feature-rich Android applications integrating REST APIs and background data synchronisation.</li>
+              <li>Implemented personalised recommendations and intelligent notifications to raise engagement.</li>
+              <li>Diagnosed and fixed complex defects, measurably improving app stability.</li>
+              <li>Partnered with QA to define and run test strategies for each release.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3>Android Developer (Freelance)</h3>
+              <span class="org">Upwork</span>
+              <span class="when">Jul 2016 &ndash; Dec 2017</span>
+            </div>
+            <ul>
+              <li>Delivered custom Android apps and bug-fix engagements for international clients.</li>
+            </ul>
+          </li>
+
+        </ol>
+      </section>
+
+      <section>
+        <div class="sec-head"><h2>Selected Projects</h2><span class="count">public repositories</span></div>
+        <div class="projects">
+
+          <article class="proj">
+            <div class="proj-head"><h3>Messaging Platform API</h3><span class="when">2026</span></div>
+            <p>Multi-channel messaging service exposing a REST API for companies, channels, instances, and messages. Telegram first, designed to extend to WhatsApp, Instagram, and Facebook. Hexagonal architecture (ports and adapters), header-based API-key auth, Swagger UI, containerised with Docker Compose.</p>
+            <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.2</li><li>JVM 21</li><li>MongoDB 7</li><li>RabbitMQ</li><li>OpenAPI</li><li>Docker</li></ul>
+          </article>
+
+          <article class="proj">
+            <div class="proj-head"><h3>Home Pharmacy</h3><span class="when">2026</span></div>
+            <p>Kotlin Multiplatform app for Android and iOS that tracks household medicines, expiry dates, and storage conditions. Fully offline by design: a local SQLDelight database and on-device OCR for scanning prescriptions, with no network calls, analytics, or third-party SDKs.</p>
+            <ul class="stack"><li>KMP</li><li>Compose Multiplatform</li><li>SQLDelight</li><li>On-device OCR</li><li>SwiftUI entry point</li></ul>
+          </article>
+
+          <article class="proj">
+            <div class="proj-head"><h3>Beverage Order Management</h3><span class="when">2026</span></div>
+            <p>Full-stack ordering system for company buffets with admin, employee, and fulfilment roles. Kotlin/Spring Boot API over MongoDB, native Compose Android client, React admin console, JWT auth, live order tracking over WebSocket, push via Firebase Cloud Messaging, and Excel/PDF reporting.</p>
+            <ul class="stack"><li>Kotlin</li><li>Spring Boot</li><li>MongoDB</li><li>Jetpack Compose</li><li>React + TypeScript</li><li>WebSocket</li><li>FCM</li><li>JWT</li></ul>
+          </article>
+
+          <article class="proj">
+            <div class="proj-head"><h3>KMM Online Store</h3><span class="when">2025</span></div>
+            <p>E-commerce client sharing business logic and UI across Android and iOS through Kotlin Multiplatform and Compose Multiplatform, with platform-specific entry points kept thin.</p>
+            <ul class="stack"><li>KMM</li><li>Compose Multiplatform</li><li>Gradle multiplatform</li></ul>
+          </article>
+
+          <article class="proj">
+            <div class="proj-head"><h3>Play Store Upload Automation</h3><span class="when">2025</span></div>
+            <p>TypeScript tooling that automates artifact upload and track promotion to Google Play, removing manual steps from the release process.</p>
+            <ul class="stack"><li>TypeScript</li><li>Play Developer API</li><li>Release automation</li></ul>
+          </article>
+
+          <article class="proj">
+            <div class="proj-head"><h3>Developer KPI Dashboard</h3><span class="when">2026</span></div>
+            <p>Lightweight dashboard for tracking engineering delivery metrics across a mobile team.</p>
+            <ul class="stack"><li>HTML</li><li>JavaScript</li><li>Metrics</li></ul>
+          </article>
+
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head"><h2>Education &amp; Training</h2></div>
+        <ul class="edu">
+          <li>
+            <span class="when">2012 &ndash; 2016</span>
+            <h3>B.Sc. Computer Science</h3>
+            <span class="sub">Faculty of Computer Science and Information &middot; Major: Computer Science, Minor: Information Systems</span>
+          </li>
+          <li>
+            <span class="when">2016 &ndash; 2017</span>
+            <h3>Mobile Application Launchpad</h3>
+            <span class="sub">Intensive Android development programme supported by Google and Udacity &mdash; mobile architecture and industry best practice.</span>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+
+    <aside class="aside">
+
+      <div class="block">
+        <h2>Core Stack</h2>
+        <dl class="skillset">
+          <div>
+            <dt>Languages</dt>
+            <dd><span>Kotlin</span><span>Java</span><span>TypeScript</span><span>C++</span><span>PHP</span><span>Node.js</span></dd>
+          </div>
+          <div>
+            <dt>Android</dt>
+            <dd><span>Jetpack Compose</span><span>XML views</span><span>KMM</span><span>MVVM</span><span>MVI</span><span>MVP</span><span>Coroutines</span><span>RxJava</span></dd>
+          </div>
+          <div>
+            <dt>Backend &amp; APIs</dt>
+            <dd><span>Spring Boot 3</span><span>REST</span><span>gRPC</span><span>Socket.IO</span><span>RabbitMQ</span><span>MongoDB</span></dd>
+          </div>
+          <div>
+            <dt>Storage</dt>
+            <dd><span>Room</span><span>SQLDelight</span><span>Realm</span><span>DataStore</span><span>SharedPreferences</span></dd>
+          </div>
+          <div>
+            <dt>DI</dt>
+            <dd><span>Hilt</span><span>Dagger 2</span><span>Koin</span></dd>
+          </div>
+          <div>
+            <dt>Delivery</dt>
+            <dd><span>Git</span><span>Jenkins</span><span>GitHub Actions</span><span>Gradle flavours</span><span>Firebase</span><span>Play Console</span></dd>
+          </div>
+          <div>
+            <dt>Practice</dt>
+            <dd><span>Clean architecture</span><span>SOLID</span><span>Unit testing</span><span>Code review</span><span>Mentoring</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="block">
+        <h2>At a Glance</h2>
+        <ul class="facts">
+          <li><span class="k">Years in Android</span><span class="v num">10 &nbsp;(since 2016)</span></li>
+          <li><span class="k">Current tenure</span><span class="v num">7 yrs &middot; Awfar Market</span></li>
+          <li><span class="k">Public repositories</span><span class="v num">36</span></li>
+          <li><span class="k">Primary language</span><span class="v">Kotlin</span></li>
+          <li><span class="k">Location</span><span class="v">Maadi, Cairo, Egypt</span></li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>Links</h2>
+        <ul class="facts">
+          <li><span class="k">LinkedIn</span><span class="v"><a href="https://www.linkedin.com/in/eng-ahmed-darwish/">eng-ahmed-darwish</a></span></li>
+          <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/darwish1994">darwish1994</a></span></li>
+          <li><span class="k">Bitbucket</span><span class="v"><a href="https://bitbucket.org/darwishawfar/">darwishawfar</a></span></li>
+          <li><span class="k">Email</span><span class="v"><a href="mailto:ahmed.darwish.dev@gmail.com">ahmed.darwish.dev@gmail.com</a></span></li>
+        </ul>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <footer class="foot">
+    Compiled from GitHub (darwish1994), Bitbucket (darwishawfar), and the darwish-personal-hub portfolio repository &middot; August 2026
+  </footer>
+
+</div>
+
+</body>
+</html>
